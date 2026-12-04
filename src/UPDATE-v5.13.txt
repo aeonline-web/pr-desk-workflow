@@ -1,0 +1,9 @@
+PR Desk v5.13 — UPDATE-ONLY FILES
+
+This archive contains only files to replace in an existing Vite project:
+- src/App.tsx
+- index.html
+- package.json
+- package-lock.json
+
+Extract and replace each file at the matching path. Keep App.tsx at src/App.tsx (do not create src/src or a nested PRDesk-v5.13 folder). Restart/rebuild the app after replacing. This update changes only Purchase Order input presentation; no database migration or Supabase change is required. Preview screenshots are intentionally provided separately and are not inside this ZIP.

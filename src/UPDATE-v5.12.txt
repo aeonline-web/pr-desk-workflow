@@ -1,0 +1,9 @@
+PR Desk v5.12 — UPDATE-ONLY FILES
+
+This archive contains only the files to replace in an existing Vite project:
+- src/App.tsx
+- index.html
+- package.json
+- package-lock.json
+
+Extract the archive and copy/replace each file at the matching path. Keep src/App.tsx inside the existing src folder; do not create src/src or a nested PRDesk-v5.12 folder. Then restart/rebuild the app. No SQL migration is included or required for this UI update. Preview screenshots are provided separately and are intentionally omitted from this ZIP to keep it small.
