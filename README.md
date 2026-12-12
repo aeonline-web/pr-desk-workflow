@@ -230,3 +230,9 @@ v5.2 เพิ่ม searchable combobox แบบเดียวกันใน
 [1]: https://designsystem.digital.gov/components/form/ "USWDS Form"
 [2]: https://www.nngroup.com/articles/errors-forms-design-guidelines/ "Nielsen Norman Group Form Error Guidelines"
 [3]: https://m3.material.io/components/text-fields/guidelines "Material Design 3 Text Field Guidelines"
+
+---
+
+## Daily application-data backup to Supabase Storage
+
+See [`README-BACKUP-SUPABASE.md`](./README-BACKUP-SUPABASE.md) for setup. GitHub Actions runs the export daily at 16:00 Thailand time and uploads a private JSON snapshot to the `pr-desk-backups` Supabase Storage bucket. Configure `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` as GitHub Actions Secrets before the first run.
